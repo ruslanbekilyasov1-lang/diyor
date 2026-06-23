@@ -1,0 +1,42 @@
+<!--
+templateType: section
+label: Hero banner
+description: "A full-width hero section with a heading, supporting text, and a call-to-action button. Used at the top of a page."
+isAvailableForNewContent: true
+screenshotPath: ../images/section-previews/hero-banner.png
+-->
+{% dnd_section
+  padding={
+    "top": 80,
+    "bottom": 80
+  },
+  background_color=theme.global_colors.background.color
+%}
+  {% dnd_column %}
+    {% dnd_row %}
+      {% dnd_module
+        path="@hubspot/rich_text"
+        label="Hero heading"
+        offset=0,
+        width=12
+      %}
+        {% module_attribute "html" %}
+          <h1 style="text-align:center; color: {{ theme.global_fonts.heading_font.color }};">
+            {{ context.heading|default("Caring for patients, simplified.", true) }}
+          </h1>
+          <p style="text-align:center; max-width: 640px; margin: 0 auto; color: {{ theme.global_fonts.body_font.color }};">
+            {{ context.subheading|default("CareTrack Clinic helps your team manage records, appointments, and patient care from one secure dashboard.", true) }}
+          </p>
+        {% end_module_attribute %}
+      {% end_dnd_module %}
+    {% end_dnd_row %}
+
+    {% dnd_row %}
+      {% dnd_module
+        path="../modules/hero-banner",
+        label="Hero CTA"
+      %}
+      {% end_dnd_module %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+{% end_dnd_section %}

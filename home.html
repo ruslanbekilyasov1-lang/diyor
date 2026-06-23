@@ -1,0 +1,27 @@
+<!--
+templateType: page
+isAvailableForNewContent: true
+label: Home page
+screenshotPath: ../images/template-previews/home.png
+-->
+{% extends "./layouts/base.html" %}
+
+{% block body %}
+  {% dnd_area "dnd_area"
+    label="Main section",
+    class="body-container body-container--home"
+  %}
+
+    {% include_dnd_partial path="../sections/hero-banner.html" %}
+
+    {% include_dnd_partial path="../sections/features-grid.html" %}
+
+    {% include_dnd_partial
+      path="../sections/call-to-action.html",
+      context={
+        "heading": "Ready to simplify patient care at CareTrack Clinic?"
+      }
+    %}
+
+  {% end_dnd_area %}
+{% endblock body %}

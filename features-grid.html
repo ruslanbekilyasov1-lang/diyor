@@ -1,0 +1,53 @@
+<!--
+templateType: section
+label: Features grid
+description: "Three-column section showcasing key product features using Feature Card modules."
+isAvailableForNewContent: true
+screenshotPath: ../images/section-previews/features-grid.png
+-->
+{% dnd_section
+  padding={
+    "top": 60,
+    "bottom": 60
+  },
+  background_color="#FFFFFF"
+%}
+  {% dnd_column width=4 %}
+    {% dnd_row %}
+      {% dnd_module
+        path="../modules/feature-card",
+        label="Feature 1",
+        icon_emoji="🗂️",
+        title="Centralized records",
+        description="<p>Store and retrieve every patient file securely, from anywhere on your team.</p>"
+      %}
+      {% end_dnd_module %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+
+  {% dnd_column width=4 %}
+    {% dnd_row %}
+      {% dnd_module
+        path="../modules/feature-card",
+        label="Feature 2",
+        icon_emoji="📅",
+        title="Smart scheduling",
+        description="<p>Reduce no-shows with automated reminders and an intuitive booking calendar.</p>"
+      %}
+      {% end_dnd_module %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+
+  {% dnd_column width=4 %}
+    {% dnd_row %}
+      {% dnd_module
+        path="../modules/feature-card",
+        label="Feature 3",
+        icon_emoji="🔒",
+        title="Role-based access",
+        description="<p>Give doctors, nurses, and admins exactly the access they need, nothing more.</p>"
+      %}
+      {% end_dnd_module %}
+    {% end_dnd_row %}
+  {% end_dnd_column %}
+{% end_dnd_section %}

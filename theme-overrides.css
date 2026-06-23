@@ -1,0 +1,65 @@
+/*
+  theme-overrides.css
+  This file applies values set in the theme's fields.json (Theme Settings editor)
+  to the site's global styles, using HubL to read from the `theme` object.
+*/
+
+body {
+  background-color: {{ theme.global_colors.background.color }};
+  color: {{ theme.global_fonts.body_font.color }};
+  font-family: '{{ theme.global_fonts.body_font.font }}', sans-serif;
+  font-size: {{ theme.global_fonts.body_font.size }}{{ theme.global_fonts.body_font.size_unit }};
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: '{{ theme.global_fonts.heading_font.font }}', sans-serif;
+  color: {{ theme.global_fonts.heading_font.color }};
+}
+
+/* Buttons */
+.hs-button,
+.hero-cta-button {
+  background-color: {{ theme.buttons.background_color.color }};
+  color: {{ theme.buttons.text_color.color }};
+  font-family: '{{ theme.buttons.font.font }}', sans-serif;
+  font-size: {{ theme.buttons.font.size }}{{ theme.buttons.font.size_unit }};
+  border: none;
+  border-radius: 6px;
+  padding: 12px 28px;
+  cursor: pointer;
+}
+
+.hs-button:hover,
+.hero-cta-button:hover {
+  background-color: {{ theme.buttons.hover_background_color.color }};
+}
+
+/* Forms */
+.hs-form label {
+  color: {{ theme.forms.label_color.color }};
+  font-family: '{{ theme.forms.font.font }}', sans-serif;
+  font-size: {{ theme.forms.font.size }}{{ theme.forms.font.size_unit }};
+}
+
+.hs-form input,
+.hs-form textarea,
+.hs-form select {
+  color: {{ theme.forms.input_text_color.color }};
+  border: 1px solid {{ theme.forms.input_border_color.color }};
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+/* Header / Footer */
+.site-header {
+  background-color: {{ theme.header.background_color.color }};
+}
+
+.site-header a {
+  color: {{ theme.header.link_color.color }};
+}
+
+.site-footer {
+  background-color: {{ theme.footer.background_color.color }};
+  color: {{ theme.footer.text_color.color }};
+}

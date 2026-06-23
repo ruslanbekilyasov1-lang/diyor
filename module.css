@@ -1,0 +1,4 @@
+/* Hero banner CTA module styles (most styling is handled inline via fields for editor flexibility) */
+.hero-cta-button:hover {
+  opacity: 0.9;
+}

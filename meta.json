@@ -1,0 +1,13 @@
+{
+  "label": "Hero Banner CTA",
+  "css_assets": [],
+  "external_js": [],
+  "global": false,
+  "help_text": "A call-to-action button used inside the hero banner section.",
+  "host_template_types": ["PAGE", "BLOG_LISTING", "BLOG_POST"],
+  "js_assets": [],
+  "other_assets": [],
+  "smart_type": "NOT_SMART",
+  "tags": ["caretrack", "cta"],
+  "is_available_for_new_content": true
+}

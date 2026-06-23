@@ -1,0 +1,11 @@
+/* _components.css - shared component styling */
+
+.site-header__logo-text,
+.site-footer__logo-text {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.hero-cta-button {
+  transition: opacity 0.15s ease;
+}

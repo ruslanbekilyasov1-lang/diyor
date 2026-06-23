@@ -1,0 +1,229 @@
+[
+  {
+    "label": "Global colors",
+    "name": "global_colors",
+    "type": "group",
+    "children": [
+      {
+        "label": "Primary",
+        "name": "primary",
+        "type": "color",
+        "inherited_value": {
+          "property_value_paths": {
+            "color": "brand_settings.primaryColor"
+          }
+        },
+        "default": { "color": "#2E5BFF" }
+      },
+      {
+        "label": "Secondary",
+        "name": "secondary",
+        "type": "color",
+        "inherited_value": {
+          "property_value_paths": {
+            "color": "brand_settings.secondaryColor"
+          }
+        },
+        "default": { "color": "#1B2434" }
+      },
+      {
+        "label": "Background",
+        "name": "background",
+        "type": "color",
+        "default": { "color": "#FFFFFF" }
+      }
+    ]
+  },
+  {
+    "label": "Global fonts",
+    "name": "global_fonts",
+    "type": "group",
+    "children": [
+      {
+        "label": "Heading font",
+        "name": "heading_font",
+        "type": "font",
+        "default": {
+          "font": "Poppins",
+          "font_set": "GOOGLE",
+          "color": "#1B2434",
+          "size": 32,
+          "size_unit": "px"
+        }
+      },
+      {
+        "label": "Body font",
+        "name": "body_font",
+        "type": "font",
+        "default": {
+          "font": "Inter",
+          "font_set": "GOOGLE",
+          "color": "#3C4858",
+          "size": 16,
+          "size_unit": "px"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Buttons",
+    "name": "buttons",
+    "type": "group",
+    "children": [
+      {
+        "label": "Background color",
+        "name": "background_color",
+        "type": "color",
+        "inherited_value": {
+          "property_value_paths": {
+            "color": "theme.global_colors.primary.color"
+          }
+        },
+        "default": { "color": "#2E5BFF" }
+      },
+      {
+        "label": "Text color",
+        "name": "text_color",
+        "type": "color",
+        "default": { "color": "#FFFFFF" }
+      },
+      {
+        "label": "Hover background color",
+        "name": "hover_background_color",
+        "type": "color",
+        "default": { "color": "#1A3FCC" }
+      },
+      {
+        "label": "Font",
+        "name": "font",
+        "type": "font",
+        "inherited_value": {
+          "property_value_paths": {
+            "font": "theme.global_fonts.body_font.font",
+            "font_set": "theme.global_fonts.body_font.font_set"
+          }
+        },
+        "default": {
+          "font": "Inter",
+          "font_set": "GOOGLE",
+          "size": 16,
+          "size_unit": "px"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Forms",
+    "name": "forms",
+    "type": "group",
+    "children": [
+      {
+        "label": "Label color",
+        "name": "label_color",
+        "type": "color",
+        "default": { "color": "#1B2434" }
+      },
+      {
+        "label": "Input border color",
+        "name": "input_border_color",
+        "type": "color",
+        "default": { "color": "#D5D9E2" }
+      },
+      {
+        "label": "Input text color",
+        "name": "input_text_color",
+        "type": "color",
+        "default": { "color": "#1B2434" }
+      },
+      {
+        "label": "Font",
+        "name": "font",
+        "type": "font",
+        "inherited_value": {
+          "property_value_paths": {
+            "font": "theme.global_fonts.body_font.font",
+            "font_set": "theme.global_fonts.body_font.font_set"
+          }
+        },
+        "default": {
+          "font": "Inter",
+          "font_set": "GOOGLE",
+          "size": 15,
+          "size_unit": "px"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Header",
+    "name": "header",
+    "type": "group",
+    "children": [
+      {
+        "label": "Logo",
+        "name": "logo",
+        "type": "logo",
+        "inherited_value": {
+          "property_value_paths": {
+            "src": "brand_settings.primaryLogo.src",
+            "alt": "brand_settings.primaryLogo.alt",
+            "height": "brand_settings.primaryLogo.height",
+            "width": "brand_settings.primaryLogo.width"
+          }
+        }
+      },
+      {
+        "label": "Background color",
+        "name": "background_color",
+        "type": "color",
+        "default": { "color": "#FFFFFF" }
+      },
+      {
+        "label": "Link color",
+        "name": "link_color",
+        "type": "color",
+        "inherited_value": {
+          "property_value_paths": {
+            "color": "theme.global_colors.secondary.color"
+          }
+        },
+        "default": { "color": "#1B2434" }
+      }
+    ]
+  },
+  {
+    "label": "Footer",
+    "name": "footer",
+    "type": "group",
+    "children": [
+      {
+        "label": "Background color",
+        "name": "background_color",
+        "type": "color",
+        "inherited_value": {
+          "property_value_paths": {
+            "color": "theme.global_colors.secondary.color"
+          }
+        },
+        "default": { "color": "#1B2434" }
+      },
+      {
+        "label": "Text color",
+        "name": "text_color",
+        "type": "color",
+        "default": { "color": "#FFFFFF" }
+      },
+      {
+        "label": "Logo",
+        "name": "logo",
+        "type": "logo",
+        "inherited_value": {
+          "property_value_paths": {
+            "src": "brand_settings.primaryLogo.src",
+            "alt": "brand_settings.primaryLogo.alt"
+          }
+        }
+      }
+    ]
+  }
+]
